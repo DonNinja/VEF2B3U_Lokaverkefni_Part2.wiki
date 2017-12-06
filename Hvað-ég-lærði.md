@@ -1,0 +1,1 @@
+Við að gera þetta verkefni lærði ég hvernig maður getur notað canvas í bland við javascript að gera 2D leiki, og ég myndi telja mig geta gert allskonar öðruvísi leiki með það sem ég veit núna.

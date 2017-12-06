@@ -1,1 +1,0 @@
-Leikur 1: Notaðu annað hvort örvatakkana eða wasd til að hreyfa kassann og ekki láta örvarnar hitta þig.
